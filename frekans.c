@@ -1,8 +1,8 @@
 /*
  * Harf Frekansi Programi
- * metin.txt dosyasindaki Turk alfabesine ait 29 harfin kac kez gectigini
- * sayar (buyuk/kucuk harf ayrimi yapmaz) ve sonucu frekans.txt'ye yazar.
- *
+ * Kullanicinin girdigi dosyadaki Turk alfabesine ait 29 harfin kac kez
+ * gectigini sayar (buyuk/kucuk harf ayrimi yapmaz) ve sonucu
+ * frekans.txt'ye yazar.
  */
 #include <stdio.h>
 #include <string.h>
